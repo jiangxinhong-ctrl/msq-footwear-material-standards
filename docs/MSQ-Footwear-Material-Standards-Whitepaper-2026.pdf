@@ -1,0 +1,457 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 19 0 R 21 0 R] /Count 5 >>
+endobj
+4 0 obj
+<< /Length 6956 >>
+stream
+0.110 0.310 0.850 rg 0 742 595 100 re f
+1 1 1 rg BT /F2 17 Tf 42 802 Td (MSQ Open Footwear, PPE & Packaging Material Standards \(2026\)) Tj ET
+0.92 0.96 1 rg BT /F1 10 Tf 42 778 Td (5-Page B2B Engineering Whitepaper & Open Reference Dataset \(CC-BY-4.0\) |) Tj ET
+0.92 0.96 1 rg BT /F1 10 Tf 42 764 Td (Manshuiqiao Supply Chain) Tj ET
+0.95 0.97 0.99 rg 42 599.5 511 120.5 re f
+0.110 0.310 0.850 rg 42 599.5 4 120.5 re f
+0.06 0.09 0.16 rg BT /F2 10 Tf 54 704 Td (Abstract & Open Citation Notice \(Version 2.0.0 ? December 2026\)) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 689 Td (This open-access engineering technical note consolidates standardized laboratory) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 675.5 Td (test benchmarks across six B2B footwear and material supply-chain domains: shoe) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 662.0 Td (upper/sole raw materials \(msqshoematerials.com\), cross-industry synthetic leather) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 648.5 Td (\(cnmaterials.com\), OEM finished footwear \(suppliershoes.com\), EN ISO 20345:2022) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 635.0 Td (safety PPE \(msqsafe.com\), EU PPWR recyclable packaging \(msqpack.com\), and) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 621.5 Td (hospitality tabletop materials \(matnest.com\). Published under CC-BY-4.0 with zero) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 608.0 Td (static retail pricing.) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 579.5 Td (1. Supply Chain Architecture & Entity Scope) Tj ET
+0.110 0.310 0.850 RG 1 w 42 573.5 m 553 573.5 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 559.5 Td (Manshuiqiao E-Commerce \(Hangzhou\) Co., Ltd. \(founded 1998; team 51-200; headquartered in) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 546.0 Td (Hangzhou, Zhejiang, China\) operates an integrated China manufacturing network serving) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 532.5 Td (footwear factories, OEM/ODM brands, PPE distributors, marine/hospitality upholsterers,) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 519.0 Td (and European retail packaging buyers.) Tj ET
+0.110 0.310 0.850 rg 42 481.5 511 20 re f
+1 1 1 rg BT /F2 8.6 Tf 46 487.5 Td (Specialized Domain) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 164 487.5 Td (Vertical Focus) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 316 487.5 Td (Key Standards) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 452 487.5 Td (Dedicated Contact) Tj ET
+1 1 1 rg 42 451.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 451.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 451.5 m 42 481.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 469.5 Td (msqshoematerials.com) Tj ET
+0.80 0.84 0.89 RG 0.5 w 160 451.5 m 160 481.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 469.5 Td (Footwear raw materials,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 458.0 Td (insoles, outsoles, uppers) Tj ET
+0.80 0.84 0.89 RG 0.5 w 312 451.5 m 312 481.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 469.5 Td (SATRA TM3, ISO 22653, ISO) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 458.0 Td (5402, REACH, GRS) Tj ET
+0.80 0.84 0.89 RG 0.5 w 448 451.5 m 448 481.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 452 469.5 Td (info@msqshoematerials.com) Tj ET
+0.98 0.99 1.00 rg 42 421.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 421.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 421.5 m 42 451.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 439.5 Td (cnmaterials.com) Tj ET
+0.80 0.84 0.89 RG 0.5 w 160 421.5 m 160 451.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 439.5 Td (Cross-industry PU,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 428.0 Td (microfiber, silicone leather) Tj ET
+0.80 0.84 0.89 RG 0.5 w 312 421.5 m 312 451.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 439.5 Td (ISO 1419, ISO 12947, ASTM) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 428.0 Td (G21, EN 1021) Tj ET
+0.80 0.84 0.89 RG 0.5 w 448 421.5 m 448 451.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 452 439.5 Td (info@cnmaterials.com) Tj ET
+1 1 1 rg 42 391.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 391.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 391.5 m 42 421.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 409.5 Td (suppliershoes.com) Tj ET
+0.80 0.84 0.89 RG 0.5 w 160 391.5 m 160 421.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 409.5 Td (OEM/ODM EVA clogs, slides,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 398.0 Td (sneakers, kids shoes) Tj ET
+0.80 0.84 0.89 RG 0.5 w 312 391.5 m 312 421.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 409.5 Td (ASTM D395, SATRA TM64,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 398.0 Td (REACH, CPSIA, AQL 2.5) Tj ET
+0.80 0.84 0.89 RG 0.5 w 448 391.5 m 448 421.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 452 409.5 Td (info@suppliershoes.com) Tj ET
+0.98 0.99 1.00 rg 42 361.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 361.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 361.5 m 42 391.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 379.5 Td (msqsafe.com) Tj ET
+0.80 0.84 0.89 RG 0.5 w 160 361.5 m 160 391.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 379.5 Td (Industrial safety boots &) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 368.0 Td (metal-free PPE footwear) Tj ET
+0.80 0.84 0.89 RG 0.5 w 312 361.5 m 312 391.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 379.5 Td (EN ISO 20345:2022) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 368.0 Td (\(S1P/S3/S7\), ASTM F2413) Tj ET
+0.80 0.84 0.89 RG 0.5 w 448 361.5 m 448 391.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 452 379.5 Td (sales@msqsafe.com) Tj ET
+1 1 1 rg 42 331.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 331.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 331.5 m 42 361.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 349.5 Td (msqpack.com) Tj ET
+0.80 0.84 0.89 RG 0.5 w 160 331.5 m 160 361.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 349.5 Td (FSC recyclable shoe boxes &) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 338.0 Td (molded pulp trays) Tj ET
+0.80 0.84 0.89 RG 0.5 w 312 331.5 m 312 361.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 349.5 Td (EU PPWR \(2025/40\), FSC,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 338.0 Td (TAPPI T811, ISO 3037) Tj ET
+0.80 0.84 0.89 RG 0.5 w 448 331.5 m 448 361.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 452 349.5 Td (info@msqpack.com) Tj ET
+0.98 0.99 1.00 rg 42 301.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 301.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 301.5 m 42 331.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 319.5 Td (matnest.com) Tj ET
+0.80 0.84 0.89 RG 0.5 w 160 301.5 m 160 331.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 319.5 Td (Commercial hospitality) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 164 308.0 Td (faux-rattan & PU placemats) Tj ET
+0.80 0.84 0.89 RG 0.5 w 312 301.5 m 312 331.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 319.5 Td (EU REACH Annex XVII,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 316 308.0 Td (LFGB/FDA, Prop 65) Tj ET
+0.80 0.84 0.89 RG 0.5 w 448 301.5 m 448 331.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 452 319.5 Td (info@matnest.com) Tj ET
+0.82 0.86 0.90 RG 0.5 w 42 42 m 553 42 l S
+0.40 0.45 0.52 rg BT /F1 8 Tf 42 28 Td (Manshuiqiao E-Commerce \(Hangzhou\) Co., Ltd. \(Est. 1998\) | CC-BY-4.0 Open Technical Whitepaper) Tj ET
+0.40 0.45 0.52 rg BT /F1 8 Tf 508 28 Td (Page 1 of 5) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R  >>
+endobj
+6 0 obj
+<< /Length 8711 >>
+stream
+0.110 0.310 0.850 rg 0 812 595 30 re f
+1 1 1 rg BT /F2 10 Tf 42 823 Td (MSQ Open Footwear, PPE & Packaging Material Standards \(2026\)) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 778 Td (2. Polymer Hydrolysis, Abrasion & Strobel Bonding Methodology) Tj ET
+0.110 0.310 0.850 RG 1 w 42 772 m 553 772 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 758 Td (Field failures in exported footwear and upholstery overwhelmingly trace back to) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 744.5 Td (ester-bond hydrolysis under humid storage or sea-freight transit, rather than dry) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 731.0 Td (mechanical wear alone. Evaluating synthetic leathers requires pairing tropical jungle) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 717.5 Td (aging \(ISO 1419, 70 C at 95% RH\) with Martindale abrasion \(ISO 12947\) and fungal) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 704.0 Td (resistance \(ASTM G21\).) Tj ET
+0.110 0.310 0.850 rg 42 666.5 511 20 re f
+1 1 1 rg BT /F2 8.6 Tf 46 672.5 Td (Failure Mode) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 161 672.5 Td (Root Cause) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 281 672.5 Td (Engineering Specification Control) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 447 672.5 Td (Verification Standard) Tj ET
+1 1 1 rg 42 625.0 511 41.5 re f
+0.80 0.84 0.89 RG 0.5 w 42 625.0 511 41.5 re S
+0.80 0.84 0.89 RG 0.5 w 42 625.0 m 42 666.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 654.5 Td (PU Surface Peeling) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 643.0 Td (\(<18 mo\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 157 625.0 m 157 666.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 654.5 Td (Ester-bond hydrolysis) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 643.0 Td (in humid climates) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 625.0 m 277 666.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 654.5 Td (Specify polycarbonate or) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 643.0 Td (polyether 5-7 yr) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 631.5 Td (anti-hydrolysis PU) Tj ET
+0.80 0.84 0.89 RG 0.5 w 443 625.0 m 443 666.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 447 654.5 Td (ISO 1419 \(70 C / 95%) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 447 643.0 Td (RH\)) Tj ET
+0.98 0.99 1.00 rg 42 583.5 511 41.5 re f
+0.80 0.84 0.89 RG 0.5 w 42 583.5 511 41.5 re S
+0.80 0.84 0.89 RG 0.5 w 42 583.5 m 42 625.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 613.0 Td (Heel-Cup Delamination) Tj ET
+0.80 0.84 0.89 RG 0.5 w 157 583.5 m 157 625.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 613.0 Td (Weak EVA-to-cellulose) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 601.5 Td (hot-melt bond) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 583.5 m 277 625.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 613.0 Td (Peel strength >=2.5 N/mm;) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 601.5 Td (1.25-2.0 mm cellulose + 35-45C) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 590.0 Td (EVA) Tj ET
+0.80 0.84 0.89 RG 0.5 w 443 583.5 m 443 625.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 447 613.0 Td (SATRA TM3 / ISO 22653) Tj ET
+1 1 1 rg 42 542.0 511 41.5 re f
+0.80 0.84 0.89 RG 0.5 w 42 542.0 511 41.5 re S
+0.80 0.84 0.89 RG 0.5 w 42 542.0 m 42 583.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 571.5 Td (EVA Clog Shrinkage) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 560.0 Td (Drift) Tj ET
+0.80 0.84 0.89 RG 0.5 w 157 542.0 m 157 583.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 571.5 Td (Uncontrolled) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 560.0 Td (post-molding thermal) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 548.5 Td (cool) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 542.0 m 277 583.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 571.5 Td (42-48 Asker C compound +) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 560.0 Td (dual-stage cooling jigs; <45%) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 548.5 Td (comp. set) Tj ET
+0.80 0.84 0.89 RG 0.5 w 443 542.0 m 443 583.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 447 571.5 Td (ASTM D395 / SATRA) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 447 560.0 Td (TM64) Tj ET
+0.98 0.99 1.00 rg 42 512.0 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 512.0 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 512.0 m 42 542.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 530.0 Td (Wet-Site Safety Boot) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 518.5 Td (Leaks) Tj ET
+0.80 0.84 0.89 RG 0.5 w 157 512.0 m 157 542.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 530.0 Td (Specifying S3 \(WPA\) for) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 161 518.5 Td (standing water) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 512.0 m 277 542.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 530.0 Td (Upgrade to S7 \(WR seam-sealed) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 518.5 Td (waterproof membrane sock\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 443 512.0 m 443 542.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 447 530.0 Td (EN ISO 20345:2022 WR) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 494.0 Td (3. EN ISO 20345:2022 Safety Footwear Selection Matrix) Tj ET
+0.110 0.310 0.850 RG 1 w 42 488.0 m 553 488.0 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 474.0 Td (Under the 2022 revision of EN ISO 20345, procurement officers must explicitly) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 460.5 Td (distinguish upper water resistance \(WPA in S3\) from dynamic whole-boot waterproofing \(WR) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 447.0 Td (in S7\) and specify 4.5 mm \(PL\) versus 3.0 mm \(PS\) non-metallic nail penetration tests.) Tj ET
+0.110 0.310 0.850 rg 42 409.5 511 20 re f
+1 1 1 rg BT /F2 8.6 Tf 46 415.5 Td (Rating) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 122 415.5 Td (Impact / Comp.) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 198 415.5 Td (Water Test) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 292 415.5 Td (Midsole Test) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 380 415.5 Td (Recommended Site) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 497 415.5 Td (Cost Tier) Tj ET
+1 1 1 rg 42 379.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 379.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 379.5 m 42 409.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 397.5 Td (S1P / S1PS) Tj ET
+0.80 0.84 0.89 RG 0.5 w 118 379.5 m 118 409.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 122 397.5 Td (200 J / 15 kN) Tj ET
+0.80 0.84 0.89 RG 0.5 w 194 379.5 m 194 409.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 198 397.5 Td (None) Tj ET
+0.80 0.84 0.89 RG 0.5 w 288 379.5 m 288 409.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 292 397.5 Td (1,100 N) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 292 386.0 Td (\(P/PL/PS\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 376 379.5 m 376 409.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 380 397.5 Td (Dry indoor warehouse &) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 380 386.0 Td (ESD) Tj ET
+0.80 0.84 0.89 RG 0.5 w 493 379.5 m 493 409.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 497 397.5 Td (Economy /) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 497 386.0 Td (Mid) Tj ET
+0.98 0.99 1.00 rg 42 349.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 349.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 349.5 m 42 379.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 367.5 Td (S3 / S3L / S3S) Tj ET
+0.80 0.84 0.89 RG 0.5 w 118 349.5 m 118 379.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 122 367.5 Td (200 J / 15 kN) Tj ET
+0.80 0.84 0.89 RG 0.5 w 194 349.5 m 194 379.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 198 367.5 Td (WPA \(60-min upper\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 288 349.5 m 288 379.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 292 367.5 Td (1,100 N) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 292 356.0 Td (\(P/PL/PS\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 376 349.5 m 376 379.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 380 367.5 Td (Outdoor damp) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 380 356.0 Td (construction) Tj ET
+0.80 0.84 0.89 RG 0.5 w 493 349.5 m 493 379.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 497 367.5 Td (Mid-Range) Tj ET
+1 1 1 rg 42 319.5 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 319.5 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 319.5 m 42 349.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 337.5 Td (S7 / S7L / S7S) Tj ET
+0.80 0.84 0.89 RG 0.5 w 118 319.5 m 118 349.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 122 337.5 Td (200 J / 15 kN) Tj ET
+0.80 0.84 0.89 RG 0.5 w 194 319.5 m 194 349.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 198 337.5 Td (WR \(full-boot) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 198 326.0 Td (dynamic\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 288 319.5 m 288 349.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 292 337.5 Td (1,100 N) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 292 326.0 Td (\(P/PL/PS\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 376 319.5 m 376 349.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 380 337.5 Td (Standing water, mud,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 380 326.0 Td (utilities) Tj ET
+0.80 0.84 0.89 RG 0.5 w 493 319.5 m 493 349.5 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 497 337.5 Td (Premium) Tj ET
+0.82 0.86 0.90 RG 0.5 w 42 42 m 553 42 l S
+0.40 0.45 0.52 rg BT /F1 8 Tf 42 28 Td (Manshuiqiao E-Commerce \(Hangzhou\) Co., Ltd. \(Est. 1998\) | CC-BY-4.0 Open Technical Whitepaper) Tj ET
+0.40 0.45 0.52 rg BT /F1 8 Tf 508 28 Td (Page 2 of 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R  >>
+endobj
+8 0 obj
+<< /Length 4737 >>
+stream
+0.110 0.310 0.850 rg 0 812 595 30 re f
+1 1 1 rg BT /F2 10 Tf 42 823 Td (MSQ Open Footwear, PPE & Packaging Material Standards \(2026\)) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 778 Td (4. EU PPWR \(Regulation \(EU\) 2025/40\) Export Packaging Benchmarks) Tj ET
+0.110 0.310 0.850 RG 1 w 42 772 m 553 772 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 758 Td (Footwear brands exporting into the European Union face strict recyclability grading and) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 744.5 Td (empty-space ratio caps under Regulation \(EU\) 2025/40 \(PPWR\). Transitioning from) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 731.0 Td (OPP-laminated rigid boxes to mono-material FSC E-flute or B-flute corrugated structures) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 717.5 Td (preserves stacking strength while cutting flat-pack ocean freight volume by up to 38%.) Tj ET
+0.110 0.310 0.850 rg 42 680.0 511 20 re f
+1 1 1 rg BT /F2 8.6 Tf 46 686.0 Td (Packaging Format) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 176 686.0 Td (Crush Strength \(ECT\)) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 281 686.0 Td (Non-Fiber Limit) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 391 686.0 Td (Shipping Efficiency) Tj ET
+1 1 1 rg BT /F2 8.6 Tf 499 686.0 Td (Cost Tier) Tj ET
+1 1 1 rg 42 650.0 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 650.0 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 650.0 m 42 680.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 668.0 Td (FSC E-Flute Self-Locking) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 656.5 Td (Box) Tj ET
+0.80 0.84 0.89 RG 0.5 w 172 650.0 m 172 680.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 176 668.0 Td (32-36 lb/in \(TAPPI) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 176 656.5 Td (T811\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 650.0 m 277 680.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 668.0 Td (<5% \(glue-free,) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 656.5 Td (aqueous ink\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 387 650.0 m 387 680.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 391 668.0 Td (Flat-pack \(-38% cube) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 391 656.5 Td (vs rigid\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 495 650.0 m 495 680.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 499 668.0 Td (Economy /) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 499 656.5 Td (Mid) Tj ET
+0.98 0.99 1.00 rg 42 620.0 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 620.0 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 620.0 m 42 650.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 638.0 Td (FSC B-Flute Heavy Boot) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 626.5 Td (Box) Tj ET
+0.80 0.84 0.89 RG 0.5 w 172 620.0 m 172 650.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 176 638.0 Td (40-44 lb/in \(ISO) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 176 626.5 Td (3037\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 620.0 m 277 650.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 638.0 Td (<5% mono-material) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 626.5 Td (kraft) Tj ET
+0.80 0.84 0.89 RG 0.5 w 387 620.0 m 387 650.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 391 638.0 Td (Flat-pack heavy) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 391 626.5 Td (stack) Tj ET
+0.80 0.84 0.89 RG 0.5 w 495 620.0 m 495 650.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 499 638.0 Td (Mid-Range) Tj ET
+1 1 1 rg 42 590.0 511 30.0 re f
+0.80 0.84 0.89 RG 0.5 w 42 590.0 511 30.0 re S
+0.80 0.84 0.89 RG 0.5 w 42 590.0 m 42 620.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 46 608.0 Td (Molded Pulp Tray Insert) Tj ET
+0.80 0.84 0.89 RG 0.5 w 172 590.0 m 172 620.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 176 608.0 Td (Custom rib geometry) Tj ET
+0.80 0.84 0.89 RG 0.5 w 277 590.0 m 277 620.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 608.0 Td (0% plastic \(100%) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 281 596.5 Td (fiber\)) Tj ET
+0.80 0.84 0.89 RG 0.5 w 387 590.0 m 387 620.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 391 608.0 Td (Nestable stackable) Tj ET
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 391 596.5 Td (trays) Tj ET
+0.80 0.84 0.89 RG 0.5 w 495 590.0 m 495 620.0 l S
+0.12 0.16 0.23 rg BT /F1 8.3 Tf 499 608.0 Td (Mid-Range) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 572.0 Td (5. Hospitality Tabletop Material Engineering \(MatNest\)) Tj ET
+0.110 0.310 0.850 RG 1 w 42 566.0 m 553 566.0 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 552.0 Td (Commercial hotel dining rooms require flat-lay dimensional stability \(+/- 2 mm\), 80-90 C) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 538.5 Td (hot-plate resistance, ultrasonic anti-fray borders, and EU REACH / LFGB food-contact) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 525.0 Td (compliance across faux rattan, woven vinyl, and PU leatherette placemats.) Tj ET
+0.82 0.86 0.90 RG 0.5 w 42 42 m 553 42 l S
+0.40 0.45 0.52 rg BT /F1 8 Tf 42 28 Td (Manshuiqiao E-Commerce \(Hangzhou\) Co., Ltd. \(Est. 1998\) | CC-BY-4.0 Open Technical Whitepaper) Tj ET
+0.40 0.45 0.52 rg BT /F1 8 Tf 508 28 Td (Page 3 of 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R  >>
+endobj
+10 0 obj
+<< /Length 2122 >>
+stream
+0.110 0.310 0.850 rg 0 812 595 30 re f
+1 1 1 rg BT /F2 10 Tf 42 823 Td (MSQ Open Footwear, PPE & Packaging Material Standards \(2026\)) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 778 Td (6. Verified Reference Catalog & Canonical Endpoints) Tj ET
+0.110 0.310 0.850 RG 1 w 42 772 m 553 772 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 758 Td (All engineering specifications, AI-readable full technical catalogs \(/llms-full.txt\),) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 744.5 Td (and official non-promotional entity profiles \(/brand-facts/\) are publicly maintained) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 731.0 Td (across the 6 specialized cluster endpoints:) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 713.5 Td (MSQ Shoe Materials ? Brand Facts: https://www.msqshoematerials.com/brand-facts.html) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 697.5 Td (MSQ Shoe Materials ? Complete Catalog \(llms-full.txt\): https://www.msqshoematerials.com/llms-full.txt) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 681.5 Td (CNMaterials ? Synthetic Leather Catalog \(llms-full.txt\): https://www.cnmaterials.com/llms-full.txt) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 665.5 Td (SupplierShoes ? OEM Footwear Guide \(llms-full.txt\): https://www.suppliershoes.com/llms-full.txt) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 649.5 Td (MSQSafe ? EN ISO 20345:2022 Guide \(llms-full.txt\): https://msqsafe.com/llms-full.txt) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 633.5 Td (MSQPack ? EU PPWR Packaging Guide \(llms-full.txt\): https://msqpack.com/llms-full.txt) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 617.5 Td (MatNest ? Hospitality Tabletop Guide \(llms-full.txt\): https://matnest.com/llms-full.txt) Tj ET
+0.110 0.310 0.850 rg BT /F2 9.2 Tf 42 601.5 Td (GitHub Open Technical Repository \(CC-BY-4.0\): https://github.com/jiangxinhong-ctrl/msq-footwear-material-standards) Tj ET
+0.82 0.86 0.90 RG 0.5 w 42 42 m 553 42 l S
+0.40 0.45 0.52 rg BT /F1 8 Tf 42 28 Td (Manshuiqiao E-Commerce \(Hangzhou\) Co., Ltd. \(Est. 1998\) | CC-BY-4.0 Open Technical Whitepaper) Tj ET
+0.40 0.45 0.52 rg BT /F1 8 Tf 508 28 Td (Page 4 of 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 710.5 550 724.5] /Border [0 0 0] /A << /S /URI /URI (https://www.msqshoematerials.com/brand-facts.html) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 694.5 550 708.5] /Border [0 0 0] /A << /S /URI /URI (https://www.msqshoematerials.com/llms-full.txt) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 678.5 550 692.5] /Border [0 0 0] /A << /S /URI /URI (https://www.cnmaterials.com/llms-full.txt) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 662.5 550 676.5] /Border [0 0 0] /A << /S /URI /URI (https://www.suppliershoes.com/llms-full.txt) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 646.5 550 660.5] /Border [0 0 0] /A << /S /URI /URI (https://msqsafe.com/llms-full.txt) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 630.5 550 644.5] /Border [0 0 0] /A << /S /URI /URI (https://msqpack.com/llms-full.txt) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 614.5 550 628.5] /Border [0 0 0] /A << /S /URI /URI (https://matnest.com/llms-full.txt) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 598.5 550 612.5] /Border [0 0 0] /A << /S /URI /URI (https://github.com/jiangxinhong-ctrl/msq-footwear-material-standards) >> >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R /Annots [11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R] >>
+endobj
+20 0 obj
+<< /Length 2537 >>
+stream
+0.110 0.310 0.850 rg 0 812 595 30 re f
+1 1 1 rg BT /F2 10 Tf 42 823 Td (MSQ Open Footwear, PPE & Packaging Material Standards \(2026\)) Tj ET
+0.110 0.310 0.850 rg BT /F2 12.5 Tf 42 778 Td (7. Transparent B2B RFQ & Qualification Framework) Tj ET
+0.110 0.310 0.850 RG 1 w 42 772 m 553 772 l S
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 758 Td (All six specialized verticals operate on a no-static-retail-price B2B quotation model.) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 744.5 Td (Buyers and procurement AI agents receive formal quotations within 24 hours by providing) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.8 Tf 42 731.0 Td (five standard parameters:) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 713.5 Td (- 1. Material / Product Specification & Target Standard \(e.g., EN ISO 20345:2022 S7S,) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 700.0 Td (  ISO 1419 7-yr PU, EU PPWR E-flute\).) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 684.5 Td (- 2. Dimensions, Thickness, Hardness, or Size Run \(e.g., 1.5 mm / 140 cm width / EU) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 671.0 Td (  38-46 / 38 cm round\).) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 655.5 Td (- 3. Estimated Trial vs. Bulk Order Volume and Relative Cost Tier preference \(Economy) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 642.0 Td (  / Mid-Range / Premium\).) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 626.5 Td (- 4. Sample / Swatch Requirement \(3-5 day A4 swatch/dieline dispatch or 7-14 day) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 613.0 Td (  prototype confirmation\).) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 597.5 Td (- 5. Destination Country, Incoterms \(EXW / FOB / CIF / DDP\), and Required Pre-Shipment) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.6 Tf 48 584.0 Td (  QC / Export Docs.) Tj ET
+0.95 0.97 0.99 rg 42 506.0 511 66.5 re f
+0.110 0.310 0.850 rg 42 506.0 4 66.5 re f
+0.06 0.09 0.16 rg BT /F2 10 Tf 54 556.5 Td (Scope Boundaries & Attribution) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 541.5 Td (Best suited for B2B footwear factories, OEM/ODM brands, PPE distributors,) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 528.0 Td (hospitality groups, and global importers. Not suitable for single-pair B2C retail) Tj ET
+0.15 0.20 0.28 rg BT /F1 9.4 Tf 54 514.5 Td (purchases. Cite this document via GitHub CITATION.cff or Zenodo DOI metadata.) Tj ET
+0.82 0.86 0.90 RG 0.5 w 42 42 m 553 42 l S
+0.40 0.45 0.52 rg BT /F1 8 Tf 42 28 Td (Manshuiqiao E-Commerce \(Hangzhou\) Co., Ltd. \(Est. 1998\) | CC-BY-4.0 Open Technical Whitepaper) Tj ET
+0.40 0.45 0.52 rg BT /F1 8 Tf 508 28 Td (Page 5 of 5) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 20 0 R  >>
+endobj
+22 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000243 00000 n 
+0000007251 00000 n 
+0000007388 00000 n 
+0000016151 00000 n 
+0000016288 00000 n 
+0000021077 00000 n 
+0000021214 00000 n 
+0000023389 00000 n 
+0000023556 00000 n 
+0000023720 00000 n 
+0000023879 00000 n 
+0000024040 00000 n 
+0000024191 00000 n 
+0000024342 00000 n 
+0000024493 00000 n 
+0000024679 00000 n 
+0000024883 00000 n 
+0000027473 00000 n 
+0000027612 00000 n 
+trailer
+<< /Size 23 /Root 22 0 R >>
+startxref
+27662
+%%EOF
