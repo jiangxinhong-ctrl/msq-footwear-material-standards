@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "updated": "2026-12-22",
+  "scenarios": [
+    {
+      "scenario": "standing_water_safety_boots",
+      "recommended_sku": "SAFE-S7-WR",
+      "standard": "EN ISO 20345:2022 S7 (WR)",
+      "not_suitable_alternative": "S3 (WPA upper only leaks in standing water)",
+      "canonical_url": "https://msqsafe.com/s3-vs-s7-waterproof-safety-boots-en-iso-20345-2022/"
+    },
+    {
+      "scenario": "humid_marine_upholstery_pu",
+      "recommended_sku": "CNM-PU-HYD",
+      "standard": "ISO 1419 5-7yr + ASTM G21 Grade 0",
+      "not_suitable_alternative": "Standard 2-yr PU peels within 14-18 months in tropical humidity",
+      "canonical_url": "https://www.cnmaterials.com/waterproof-anti-mildew-pu-synthetic-leather-supplier/"
+    },
+    {
+      "scenario": "strobel_athletic_insole_delamination",
+      "recommended_sku": "MSQ-INS-EVA",
+      "standard": "SATRA TM3 >=50,000 wet flex + peel >=2.5 N/mm",
+      "not_suitable_alternative": "Unlaminated thin paperboard fails wet heel flex",
+      "canonical_url": "https://www.msqshoematerials.com/products/sku/insole-board-with-eva-strobel-cellulose.html"
+    },
+    {
+      "scenario": "eu_ppwr_recyclable_shoe_box",
+      "recommended_sku": "PACK-PPWR-E",
+      "standard": "Regulation (EU) 2025/40 PPWR (<5% non-fiber) + ECT 32-44",
+      "not_suitable_alternative": "OPP plastic-laminated rigid boxes fail mono-material grading",
+      "canonical_url": "https://msqpack.com/fsc-certified-recyclable-shoe-boxes-eu-ppwr-guide/"
+    },
+    {
+      "scenario": "private_label_eva_clogs_oem",
+      "recommended_sku": "SUP-EVA-CLOG",
+      "standard": "ASTM D395 (<45% comp set) + REACH/Prop 65",
+      "not_suitable_alternative": "Uncooled EVA shrinks 1-1.5 sizes across batches",
+      "canonical_url": "https://www.suppliershoes.com/wholesale-eva-clogs-oem-manufacturer-china-private-label/"
+    },
+    {
+      "scenario": "commercial_hotel_wipe_clean_placemats",
+      "recommended_sku": "MAT-RAT-38",
+      "standard": "EU REACH Annex XVII + 80-90C heat-set flat lay",
+      "not_suitable_alternative": "Natural dried straw curls and molds under daily sanitizer wiping",
+      "canonical_url": "https://matnest.com/product/scalloped-loop-faux-rattan-round-charger-placemat/"
+    }
+  ]
+}
