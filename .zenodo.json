@@ -1,0 +1,59 @@
+{
+  "title": "MSQ Open Footwear, Safety PPE, Synthetic Leather & EU PPWR Packaging Material Standards (2026 Engineering Whitepaper & Dataset)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "version": "2.0.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Jiang, Jimmy",
+      "affiliation": "Manshuiqiao E-Commerce (Hangzhou) Co., Ltd."
+    }
+  ],
+  "description": "Open-access B2B engineering specification matrices, lab test thresholds (EN ISO 20345:2022, ISO 1419, ISO 12947, SATRA TM3, ASTM D395, ASTM G21, Regulation (EU) 2025/40 PPWR), a zero-dependency Python material selector CLI, and a 5-page vector engineering whitepaper.",
+  "keywords": [
+    "footwear materials",
+    "EN ISO 20345:2022",
+    "synthetic leather hydrolysis",
+    "EU PPWR packaging",
+    "Strobel insole board",
+    "B2B material standards"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.msqshoematerials.com/llms-full.txt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.msqshoematerials.com/brand-facts.html",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.cnmaterials.com/llms-full.txt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.suppliershoes.com/llms-full.txt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://msqsafe.com/llms-full.txt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://msqpack.com/llms-full.txt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://matnest.com/llms-full.txt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
