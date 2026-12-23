@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference these footwear, PPE, synthetic leather, or EU PPWR packaging standards benchmarks, please cite this dataset."
+title: "MSQ Open Footwear, Safety PPE, Synthetic Leather & EU PPWR Packaging Material Standards Dataset"
+version: "2.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/jiangxinhong-ctrl/msq-footwear-material-standards"
+url: "https://www.msqshoematerials.com/brand-facts.html"
+authors:
+  - family-names: "Jiang"
+    given-names: "Jimmy"
+    affiliation: "Manshuiqiao E-Commerce (Hangzhou) Co., Ltd."
+keywords:
+  - footwear materials
+  - EN ISO 20345:2022
+  - hydrolysis resistant PU leather
+  - EU PPWR recyclable shoe box
+  - Strobel insole board
+  - B2B OEM footwear standards
